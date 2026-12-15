@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wine Bar ChibaTech</title>
+    <!-- Bootstrap 5 -->
+<link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+<!-- 自作CSS -->
+<link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- ヘッダー -->
+    <header>
+        <a href="index.html">
+            <img src="images/header.jpg"
+                 alt="Wine Bar ChibaTech"
+                 class="header-image">
+        </a>
+    </header>
+
+    <!-- ナビゲーション -->
+    <nav>
+        <a href="index.html" class="active">ホーム</a>
+        <a href="concept.html">こだわり</a>
+        <a href="menu.html">メニュー</a>
+        <a href="course.html">コース</a>
+        <a href="access.html">アクセス</a>
+    </nav>
+
+    <!-- メインコンテンツ -->
+    
+<main>
+
+    <!-- Bootstrapのグリッドシステム -->
+    <div class="row align-items-center g-4">
+
+        <!-- 左側：店舗写真 -->
+        <div class="col-12 col-md-6">
+
+            <div class="main-image">
+                <img src="images/外観.jpg"
+                     alt="店舗の外観"
+                     class="img-fluid">
+            </div>
+
+        </div>
+
+        <!-- 右側：店舗紹介 -->
+        <div class="col-12 col-md-6">
+
+            <div class="introduction">
+                <h2>Wine Bar ChibaTechへようこそ</h2>
+
+                <p>
+                    美味しいイタリア料理とワインを楽しめる
+                    レストランです。
+                </p>
+
+                <p>
+                    こだわりの料理とともに、
+                    素敵なひとときをお過ごしください。
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+<!-- おすすめメニューのGIFアニメーション -->
+<section class="gif-section mt-5 text-center">
+
+    <h2>おすすめメニュー</h2>
+
+    <p>
+        当店自慢の料理とワインをご紹介します。
+    </p>
+
+    <img
+        src="images/menu-animation.gif"
+        alt="パスタ、ステーキ、ワインの写真が切り替わるアニメーション"
+        class="img-fluid gif-image">
+
+</section>
+
+<!-- パスタの紹介動画 -->
+<section class="video-section mt-5 text-center">
+
+    <h2>こだわりのパスタ</h2>
+
+    <p>
+        当店のパスタを動画でご紹介します。
+    </p>
+
+    <video
+        class="restaurant-video"
+        controls
+        preload="metadata"
+        playsinline>
+
+        <source src="videos/パスタ.mp4" type="video/mp4">
+
+        お使いのブラウザは動画再生に対応していません。
+    </video>
+
+</section>
+
+</main>
+
+
+    <!-- フッター -->
+    <footer>
+        <p>&copy; Wine Bar ChibaTech</p>
+    </footer>
+
+</body>
+</html>
